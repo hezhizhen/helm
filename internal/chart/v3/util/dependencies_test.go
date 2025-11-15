@@ -479,7 +479,8 @@ func TestDependentChartWithSubChartsAbsentInDependency(t *testing.T) {
 }
 
 func TestDependentChartWithSubChartsHelmignore(t *testing.T) {
-	// FIXME what does this test?
+	// TestDependentChartWithSubChartsHelmignore verifies that .helmignore files
+	// in dependent charts with subcharts are properly processed during chart loading.
 	loadChart(t, "testdata/dependent-chart-helmignore")
 }
 

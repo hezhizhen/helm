@@ -55,7 +55,7 @@ import (
 	"helm.sh/helm/v4/pkg/storage/driver"
 )
 
-// Timestamper is a function capable of producing a timestamp.Timestamper.
+// Timestamper is a function capable of producing a timestamp.
 //
 // By default, this is a time.Time function from the Helm time package. This can
 // be overridden for testing though, so that timestamps are predictable.

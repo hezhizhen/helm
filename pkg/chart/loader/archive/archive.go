@@ -175,7 +175,7 @@ func EnsureArchive(name string, raw *os.File) error {
 		return fmt.Errorf("file '%s' cannot be read: %s", name, err)
 	}
 
-	// Helm may identify achieve of the application/x-gzip as application/vnd.ms-fontobject.
+	// Helm may identify archive of the application/x-gzip as application/vnd.ms-fontobject.
 	// Fix for: https://github.com/helm/helm/issues/12261
 	if contentType := http.DetectContentType(buffer); contentType != "application/x-gzip" && !isGZipApplication(buffer) {
 		// TODO: Is there a way to reliably test if a file content is YAML? ghodss/yaml accepts a wide
